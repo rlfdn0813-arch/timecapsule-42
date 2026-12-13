@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>42년 마지막 타임캡슐</title>
+<meta name="claude:search" content="받는 사람마다 다른 개인 링크로만 열리는 타임캡슐 편지 페이지. 밤하늘 위 봉투의 붉은 밀랍 봉인을 누르면 1년 전 자신에게 쓴 편지와 봉인된 시간, 그해의 키워드가 펼쳐진다. 카드 더미에서 말씀 한 장을 뽑고, 키워드 카드를 이미지로 저장할 수 있다. 미래의 나에게 쓰는 편지, 디지털 타임캡슐, 연말 편지와 비슷하다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="42년 마지막 타임캡슐">
+<meta property="og:description" content="1년 전의 당신이 보낸 편지가 도착했어요">
+<meta property="og:image" content="https://rlfdn0813-arch.github.io/timecapsule-42/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&family=Nanum+Pen+Script&display=swap">
+<style>
+:root{color-scheme:dark;--sky:#0b1330;--sky2:#1b2a5c;--ink:#eef0fa;--mute:#a6b0d6;--line:rgba(238,240,250,.2);--paper:#fbf8f1;--pen:#2c2a33;--pen2:#6f6a73;--seal:#b8263f;--serif:"Gowun Batang","Nanum Myeongjo",serif;--sans:"Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--hand:"Nanum Pen Script","Gowun Dodum",cursive}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;min-height:100svh;background:var(--sky);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid var(--paper);outline-offset:3px}
+.top{margin:0;font:15px var(--sans);color:var(--mute)}
+.sub{margin:0;color:var(--mute)}
+.cta{min-height:52px;width:min(100%,340px);padding:0 28px;border:0;border-radius:999px;background:var(--seal);color:#fff;font-weight:700;font-size:17px;box-shadow:0 10px 26px rgba(184,38,63,.38)}
+.cta:disabled{opacity:.6}
+.ghost{min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:999px;background:transparent;font-size:15px}
+.sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.sky .tw{animation:tw 3.2s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.12}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg class="sky" viewBox="0 0 400 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1330"/><stop offset="1" stop-color="#1b2a5c"/></linearGradient></defs><rect x="-200" y="-200" width="800" height="1200" fill="url(#skyg)"/><circle cx="259.8" cy="71.0" r="1.18" fill="#fff" opacity="0.64" class="tw" style="animation-delay:-2.6s"/><circle cx="145.9" cy="338.3" r="1.78" fill="#fff" opacity="0.69"/><circle cx="95.1" cy="206.6" r="1.14" fill="#fff" opacity="0.39"/><circle cx="191.7" cy="85.8" r="0.63" fill="#fff" opacity="0.83"/><circle cx="126.8" cy="761.1" r="0.66" fill="#fff" opacity="0.90"/><circle cx="309.8" cy="640.2" r="0.69" fill="#fff" opacity="0.42"/><circle cx="80.7" cy="650.6" r="1.10" fill="#fff" opacity="0.55"/><circle cx="180.8" cy="251.9" r="1.28" fill="#fff" opacity="0.74"/><circle cx="162.9" cy="672.2" r="1.54" fill="#fff" opacity="0.58"/><circle cx="321.8" cy="483.9" r="1.01" fill="#fff" opacity="0.58" class="tw" style="animation-delay:-1.7s"/><circle cx="15.0" cy="518.2" r="1.77" fill="#fff" opacity="0.31"/><circle cx="106.6" cy="306.9" r="1.45" fill="#fff" opacity="0.40"/><circle cx="280.9" cy="326.7" r="1.13" fill="#fff" opacity="0.75"/><circle cx="41.3" cy="576.3" r="0.56" fill="#fff" opacity="0.86"/><circle cx="307.9" cy="690.4" r="1.66" fill="#fff" opacity="0.87"/><circle cx="301.1" cy="793.3" r="1.13" fill="#fff" opacity="0.70"/><circle cx="88.3" cy="388.8" r="0.81" fill="#fff" opacity="0.42"/><circle cx="150.2" cy="146.7" r="1.77" fill="#fff" opacity="0.66"/><circle cx="221.2" cy="449.9" r="0.93" fill="#fff" opacity="0.87" class="tw" style="animation-delay:-1.2s"/><circle cx="182.4" cy="355.6" r="0.62" fill="#fff" opacity="0.45"/><circle cx="47.6" cy="673.7" r="1.01" fill="#fff" opacity="0.49"/><circle cx="293.0" cy="353.1" r="1.76" fill="#fff" opacity="0.70"/><circle cx="267.6" cy="781.7" r="1.51" fill="#fff" opacity="0.75"/><circle cx="39.7" cy="286.4" r="0.99" fill="#fff" opacity="0.38"/><circle cx="307.3" cy="575.5" r="0.77" fill="#fff" opacity="0.25"/><circle cx="7.1" cy="150.5" r="1.31" fill="#fff" opacity="0.47"/><circle cx="153.7" cy="500.1" r="0.65" fill="#fff" opacity="0.49"/><circle cx="140.3" cy="688.2" r="1.15" fill="#fff" opacity="0.54" class="tw" style="animation-delay:-0.2s"/><circle cx="74.6" cy="731.0" r="0.69" fill="#fff" opacity="0.38"/><circle cx="51.6" cy="721.0" r="1.17" fill="#fff" opacity="0.25"/><circle cx="301.4" cy="24.2" r="1.44" fill="#fff" opacity="0.61"/><circle cx="12.5" cy="572.5" r="0.59" fill="#fff" opacity="0.70"/><circle cx="9.1" cy="181.3" r="1.50" fill="#fff" opacity="0.75"/><circle cx="361.1" cy="59.4" r="0.76" fill="#fff" opacity="0.71"/><circle cx="33.5" cy="184.4" r="1.14" fill="#fff" opacity="0.77"/><circle cx="383.8" cy="707.0" r="1.21" fill="#fff" opacity="0.29"/><circle cx="12.9" cy="547.3" r="1.74" fill="#fff" opacity="0.48" class="tw" style="animation-delay:-1.3s"/><circle cx="272.2" cy="321.4" r="1.06" fill="#fff" opacity="0.34"/><circle cx="161.5" cy="365.7" r="1.42" fill="#fff" opacity="0.45"/><circle cx="319.0" cy="719.6" r="0.84" fill="#fff" opacity="0.64"/><circle cx="380.8" cy="778.3" r="1.16" fill="#fff" opacity="0.59"/><circle cx="336.8" cy="158.9" r="1.28" fill="#fff" opacity="0.79"/><circle cx="209.1" cy="515.1" r="0.82" fill="#fff" opacity="0.81"/><circle cx="195.0" cy="627.6" r="1.54" fill="#fff" opacity="0.43"/><circle cx="55.3" cy="282.3" r="1.27" fill="#fff" opacity="0.47"/><circle cx="230.5" cy="649.8" r="1.79" fill="#fff" opacity="0.87" class="tw" style="animation-delay:-0.5s"/><circle cx="139.0" cy="461.8" r="0.66" fill="#fff" opacity="0.60"/><circle cx="205.4" cy="342.1" r="0.91" fill="#fff" opacity="0.32"/><circle cx="372.2" cy="414.5" r="0.60" fill="#fff" opacity="0.32"/><circle cx="267.4" cy="440.7" r="1.62" fill="#fff" opacity="0.77"/><circle cx="84.4" cy="660.8" r="1.58" fill="#fff" opacity="0.50"/><circle cx="55.1" cy="773.0" r="0.80" fill="#fff" opacity="0.76"/><circle cx="367.7" cy="461.7" r="1.07" fill="#fff" opacity="0.37"/><circle cx="183.8" cy="134.7" r="1.67" fill="#fff" opacity="0.34"/><circle cx="113.6" cy="733.9" r="1.23" fill="#fff" opacity="0.69" class="tw" style="animation-delay:-1.5s"/><circle cx="40.3" cy="316.1" r="1.14" fill="#fff" opacity="0.88"/><circle cx="109.6" cy="198.2" r="1.00" fill="#fff" opacity="0.38"/><circle cx="210.0" cy="67.6" r="1.06" fill="#fff" opacity="0.31"/><circle cx="152.9" cy="211.9" r="1.15" fill="#fff" opacity="0.46"/><circle cx="81.1" cy="453.1" r="0.78" fill="#fff" opacity="0.41"/><circle cx="48.9" cy="788.0" r="1.07" fill="#fff" opacity="0.46"/><circle cx="355.8" cy="459.9" r="1.50" fill="#fff" opacity="0.69"/><circle cx="68.0" cy="675.3" r="1.52" fill="#fff" opacity="0.40"/><circle cx="56.5" cy="377.0" r="1.77" fill="#fff" opacity="0.54" class="tw" style="animation-delay:-1.4s"/><circle cx="143.7" cy="416.0" r="1.38" fill="#fff" opacity="0.86"/><circle cx="116.6" cy="312.8" r="1.39" fill="#fff" opacity="0.55"/><circle cx="283.0" cy="443.5" r="1.61" fill="#fff" opacity="0.31"/><circle cx="143.6" cy="79.4" r="1.69" fill="#fff" opacity="0.42"/><circle cx="347.8" cy="468.8" r="1.35" fill="#fff" opacity="0.60"/><circle cx="182.7" cy="28.0" r="1.06" fill="#fff" opacity="0.56"/><circle cx="134.0" cy="212.0" r="1.58" fill="#fff" opacity="0.49"/><circle cx="226.2" cy="425.3" r="1.41" fill="#fff" opacity="0.88"/><circle cx="147.3" cy="538.1" r="0.77" fill="#fff" opacity="0.67" class="tw" style="animation-delay:-0.5s"/><circle cx="83.8" cy="743.5" r="0.91" fill="#fff" opacity="0.80"/><circle cx="44.8" cy="768.6" r="0.74" fill="#fff" opacity="0.30"/><circle cx="69.7" cy="458.9" r="0.82" fill="#fff" opacity="0.65"/><circle cx="84.7" cy="765.6" r="1.77" fill="#fff" opacity="0.85"/><circle cx="210.1" cy="793.8" r="1.42" fill="#fff" opacity="0.60"/><circle cx="136.8" cy="146.0" r="1.19" fill="#fff" opacity="0.31"/><circle cx="71.7" cy="103.7" r="1.64" fill="#fff" opacity="0.82"/><circle cx="137.1" cy="159.6" r="1.76" fill="#fff" opacity="0.42"/><circle cx="1.6" cy="214.1" r="1.66" fill="#fff" opacity="0.57" class="tw" style="animation-delay:-1.7s"/><circle cx="273.0" cy="767.6" r="1.25" fill="#fff" opacity="0.42"/><circle cx="336.4" cy="402.0" r="1.04" fill="#fff" opacity="0.40"/><circle cx="5.6" cy="387.3" r="0.82" fill="#fff" opacity="0.50"/><circle cx="125.4" cy="320.5" r="0.62" fill="#fff" opacity="0.30"/><circle cx="377.1" cy="298.6" r="1.60" fill="#fff" opacity="0.27"/><circle cx="47.1" cy="386.5" r="0.66" fill="#fff" opacity="0.48"/><circle cx="121.8" cy="545.9" r="0.58" fill="#fff" opacity="0.55"/><circle cx="263.0" cy="685.7" r="1.30" fill="#fff" opacity="0.34"/></svg>
+<div class="moon"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<radialGradient id="sg" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#e45a70"/><stop offset=".55" stop-color="#b3233c"/><stop offset="1" stop-color="#6c0e21"/></radialGradient>
+<clipPath id="cl"><path d="M-60-60H3L-4-26L5-8L-3 12L4 30L-1 60H-60Z"/></clipPath>
+<clipPath id="cr"><path d="M60-60H3L-4-26L5-8L-3 12L4 30L-1 60H60Z"/></clipPath>
+<g id="seal-art"><path d="M45.8 -5.0Q48.2 0.0 47.3 5.3Q46.5 10.6 43.3 15.0Q40.1 19.3 38.8 24.6Q37.5 29.9 33.0 32.9Q28.6 35.8 23.4 36.9Q18.3 38.1 13.8 39.3Q9.3 40.6 4.6 41.4Q0.0 42.2 -5.2 44.0Q-10.4 45.7 -15.0 43.2Q-19.6 40.6 -23.8 37.9Q-28.1 35.2 -33.3 33.0Q-38.5 30.7 -40.6 25.6Q-42.6 20.5 -43.4 15.3Q-44.2 10.1 -43.0 5.0Q-41.8 0.0 -41.6 -4.7Q-41.3 -9.4 -41.1 -14.6Q-41.0 -19.7 -36.9 -23.0Q-32.9 -26.2 -30.2 -30.4Q-27.6 -34.6 -24.1 -38.8Q-20.7 -43.0 -15.7 -45.1Q-10.8 -47.1 -5.4 -47.5Q-0.0 -47.8 4.8 -44.9Q9.6 -42.0 14.5 -41.2Q19.5 -40.4 23.8 -37.8Q28.0 -35.2 30.0 -30.3Q31.9 -25.4 35.2 -22.0Q38.5 -18.5 41.0 -14.2Q43.5 -9.9 45.8 -5.0Z" fill="url(#sg)"/><circle r="30" fill="none" stroke="#6c0e21" stroke-opacity=".5" stroke-width="3"/><circle cx="-1" cy="-1" r="30" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="1.2"/><text x="-.9" y="10" text-anchor="middle" font-family="Gowun Batang,serif" font-weight="700" font-size="29" fill="#f08a9a" fill-opacity=".55">42</text><text y="11" text-anchor="middle" font-family="Gowun Batang,serif" font-weight="700" font-size="29" fill="#7a1226">42</text></g>
+</defs></svg>
+
+<style>
+#seal{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(12px,2.4svh,22px);padding:28px max(16px,5vw) 40px;text-align:center}
+.moon{position:fixed;top:6%;left:9%;width:46px;height:46px;border-radius:50%;box-shadow:-10px 7px 0 0 #f3efe2;z-index:-1;pointer-events:none}
+.stage{position:relative;width:min(82vw,380px,56svh);aspect-ratio:3/2;margin:clamp(18px,5svh,48px) 0 clamp(14px,3svh,30px)}
+.env{position:absolute;inset:0;transform:rotate(-3deg);perspective:900px}
+.env>*{position:absolute}
+.in{inset:0;background:#d9cbb1;border-radius:3px}
+.sheet{left:7%;right:7%;top:5%;bottom:8%;z-index:2;background:repeating-linear-gradient(transparent 0 13px,rgba(44,42,51,.09) 13px 14px) 0 24px/100% 100% no-repeat,var(--paper);border-radius:2px;transition:transform .85s cubic-bezier(.2,.8,.2,1)}
+.front{inset:0;width:100%;height:100%;z-index:3}
+.fshadow{left:0;right:0;top:0;height:64%;z-index:4;background:rgba(80,52,24,.16);clip-path:polygon(0 0,100% 0,50% 100%);transition:opacity .3s}
+.flap{left:0;right:0;top:0;height:61%;z-index:5;background:linear-gradient(170deg,#f8f1e3,#e4d6bc);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:50% 0;transition:transform .55s cubic-bezier(.45,0,.25,1),z-index 0s .26s}
+.to{left:8%;bottom:7%;z-index:6;margin:0;font:clamp(22px,6.2vw,31px)/1 var(--hand);color:var(--pen);text-align:left;white-space:nowrap}
+.post{right:15%;bottom:8%;width:28%;z-index:6;color:#56628f;opacity:.75;transform:rotate(-10deg)}
+.stamp{right:5%;bottom:12%;width:15%;z-index:5;background:#fff;padding:3px;border:3px dotted #ece1cc;box-shadow:0 1px 2px rgba(0,0,0,.18)}
+.stamp svg{display:block;width:100%;height:auto}
+.seal{left:50%;top:61%;width:24%;aspect-ratio:1;z-index:7;transform:translate(-50%,-50%);border:0;padding:0;background:none;border-radius:50%}
+.seal::before{content:"";position:absolute;inset:-12%;border-radius:50%;border:2px solid rgba(251,248,241,.6);animation:pulse 2.4s ease-out infinite}
+.seal:disabled{cursor:default}.seal:disabled::before{display:none}
+.sv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transition:transform .5s cubic-bezier(.3,.7,.3,1),opacity .45s .05s}
+@keyframes pulse{from{transform:scale(.9);opacity:.9}to{transform:scale(1.4);opacity:0}}
+.crack .sv.l{transform:translate(-26%,16%) rotate(-26deg);opacity:0}
+.crack .sv.r{transform:translate(26%,16%) rotate(22deg);opacity:0}
+.crack .seal::before{display:none}
+.open .flap{transform:rotateX(180deg);z-index:1}
+.open .fshadow{opacity:0}
+.rise .sheet{transform:translateY(-62%)}
+.cast{position:absolute;left:2%;right:2%;bottom:-17%;height:24%;background:radial-gradient(closest-side,rgba(2,5,18,.62),transparent)}
+#seal h1{margin:0;max-width:15em;font:700 clamp(30px,8vw,46px)/1.16 var(--serif);word-break:keep-all}
+.since{margin:0;font-size:16px}
+.since b{font:700 22px var(--serif)}
+.since span{font-variant-numeric:tabular-nums;color:var(--mute)}
+</style>
+<section id="seal">
+  <p class="top">42년 마지막 타임캡슐</p>
+  <div class="stage">
+    <div class="cast"></div>
+    <div class="env" id="env">
+      <div class="in"></div>
+      <div class="sheet"></div>
+      <svg class="front" viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L150 114L0 200Z" fill="#f2e9d7"/><path d="M300 0L150 114L300 200Z" fill="#e8dcc4"/><path d="M0 200L150 98L300 200Z" fill="#f8f2e6"/><path d="M0 200L150 98L300 200" fill="none" stroke="#8a6a45" stroke-opacity=".22" stroke-width="1.2" vector-effect="non-scaling-stroke"/></svg>
+      <div class="fshadow"></div>
+      <div class="flap"></div>
+      <p class="to" id="toName">To.</p>
+      <svg class="post" viewBox="0 0 120 64" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="88" cy="32" r="27" stroke-width="2"/><circle cx="88" cy="32" r="21"/><path d="M2 20q7-5 14 0t14 0t14 0t14 0M2 32q7-5 14 0t14 0t14 0t14 0M2 44q7-5 14 0t14 0t14 0t14 0" stroke-width="2"/></g><text id="pm" x="88" y="31" text-anchor="middle" font-size="9" font-family="Gowun Dodum,sans-serif" fill="currentColor">2025.12.30</text><text x="88" y="43" text-anchor="middle" font-size="9" font-family="Gowun Dodum,sans-serif" fill="currentColor">42년</text></svg>
+      <div class="stamp" aria-hidden="true"><svg viewBox="0 0 40 50"><rect width="40" height="50" fill="#1b2a5c"/><circle cx="25" cy="17" r="9" fill="#f3efe2"/><circle cx="29.5" cy="13.5" r="8" fill="#1b2a5c"/><path d="M11 30l1.6 4 4 1.6-4 1.6-1.6 4-1.6-4-4-1.6 4-1.6z" fill="#f3efe2"/><circle cx="30" cy="38" r="1" fill="#f3efe2"/><circle cx="21" cy="29" r=".8" fill="#f3efe2"/></svg></div>
+      <button class="seal" id="sealBtn" aria-label="봉인 열기" disabled><svg class="sv l" viewBox="-50 -50 100 100"><g clip-path="url(#cl)"><use href="#seal-art"/></g></svg><svg class="sv r" viewBox="-50 -50 100 100"><g clip-path="url(#cr)"><use href="#seal-art"/></g></svg></button>
+    </div>
+  </div>
+  <h1 id="head">이 편지는 받는 사람의 링크로만 열려요</h1>
+  <p class="sub" id="sub">받은 개인 링크로 열면 봉인이 풀립니다.</p>
+  <p class="since" id="since" hidden>봉인된 지 <b id="days">0</b>일 <span id="clock">00:00:00</span></p>
+  <button class="cta" id="openBtn" hidden>봉인 열기</button>
+</section>
+
+<style>
+#read{padding:clamp(28px,6vw,56px) 16px 72px}
+#read>*{max-width:620px;margin-inline:auto}
+.paper{margin-top:22px;margin-bottom:30px;padding:clamp(24px,6vw,44px);background:var(--paper);color:var(--pen);border-radius:6px;box-shadow:0 26px 60px rgba(2,6,24,.5);transform:rotate(-.5deg)}
+.paper+.paper{transform:rotate(.6deg)}
+.ptag{margin:0 0 4px;font:14px var(--sans);color:var(--seal)}
+.pto{margin:0 0 18px;font:34px/1.15 var(--hand)}
+.ptext{font:17.5px/1.95 var(--serif);white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere}
+.pfrom{margin:26px 0 0;text-align:right;font:30px/1.15 var(--hand)}
+.pfrom small{display:block;font:13px/1.6 var(--sans);color:var(--pen2)}
+.kw{margin-top:60px;text-align:center}
+.lab{margin:0 0 8px;font:15px var(--sans);color:var(--mute)}
+.kwords span{display:block;font:700 clamp(42px,13vw,68px)/1.12 var(--serif);color:var(--paper);word-break:keep-all}
+.kwsub{margin:10px 0 0;color:var(--mute)}
+.ask{margin:34px 0 12px;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.chips button{min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.04);font-size:16px}
+.chips button[aria-pressed=true]{background:var(--seal);border-color:var(--seal);color:#fff}
+</style>
+<section id="read" hidden>
+  <p class="top">42년 마지막 타임캡슐</p>
+  <div id="letters"></div>
+  <section class="kw">
+    <p class="lab">42년의 키워드</p>
+    <div class="kwords" id="kwWords"></div>
+    <p class="kwsub" id="kwSub" hidden></p>
+    <p class="ask">1년이 지난 지금, 이 키워드는?</p>
+    <div class="chips" id="chips" role="group" aria-label="43년의 대답"><button data-r="0" aria-pressed="false">이뤄냈어요</button><button data-r="1" aria-pressed="false">자라는 중이에요</button><button data-r="2" aria-pressed="false">다시 품을게요</button></div>
+  </section>
+
+  <style>
+  .draw{margin-top:68px;text-align:center}
+  .draw h2{margin:0 0 6px;font:700 clamp(28px,7.6vw,38px)/1.2 var(--serif)}
+  .fan{position:relative;height:250px;margin-top:10px}
+  .card{position:absolute;left:50%;bottom:12px;width:92px;height:132px;margin-left:-46px;padding:0;border:3px solid var(--paper);border-radius:10px;background:radial-gradient(circle,rgba(251,248,241,.5) 1.2px,transparent 1.9px) 0 0/12px 12px,var(--seal);box-shadow:0 10px 20px rgba(2,6,24,.45);transform-origin:50% 185%;transform:rotate(var(--a));transition:transform .4s cubic-bezier(.2,.8,.2,1),opacity .3s}
+  .card::after{content:"";position:absolute;inset:0;margin:auto;width:30px;height:30px;background:var(--paper);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
+  .card:hover,.card:focus-visible{transform:rotate(var(--a)) translateY(-12px)}
+  .fan.done .card:not(.pick){opacity:0}
+  .fan .card.pick{transform:translateY(-44px) scale(1.18)}
+  .qcard{margin:18px 0 0;padding:28px 24px 22px;background:var(--paper);color:var(--pen);border-radius:14px;text-align:left;box-shadow:0 22px 50px rgba(2,6,24,.45)}
+  .qcard blockquote{margin:0;font:18px/1.85 var(--serif);word-break:keep-all}
+  .qcard figcaption{margin-top:14px;font:14px var(--sans);color:var(--pen2);text-align:right}
+  .save{margin-top:64px;text-align:center}
+  .save .sub{margin-top:10px;font-size:15px}
+  .foot{margin-top:56px!important;text-align:center;font-size:13px;color:var(--mute)}
+  </style>
+  <section class="draw">
+    <h2>44년을 여는 말씀 한 장</h2>
+    <p class="sub" id="drawHint">마음 가는 카드를 한 장 고르세요</p>
+    <div class="fan" id="fan"></div>
+    <figure class="qcard" id="qcard" hidden><blockquote id="qtext"></blockquote><figcaption id="qsrc"></figcaption></figure>
+  </section>
+  <section class="save">
+    <button class="cta" id="saveBtn">카드로 간직하기</button>
+    <p class="sub" id="saveMsg">키워드와 뽑은 말씀을 한 장의 이미지로 만들어요.</p>
+  </section>
+  <p class="foot">이 페이지는 받은 사람의 개인 링크로만 열립니다.</p>
+</section>
+
+<style>
+.ov{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:16px;background:rgba(5,9,26,.94);text-align:center}
+.ov img{max-width:100%;max-height:74svh;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.5);-webkit-touch-callout:default}
+.ov p{margin:0}
+#admin{max-width:760px;margin:0 auto;padding:32px 16px 72px}
+#admin h1{margin:8px 0 4px;font:700 clamp(34px,9vw,46px)/1.1 var(--serif)}
+#admin .lab{margin-top:26px}
+#tpl,.fb{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.06);color:var(--ink);font:16px/1.6 var(--sans);resize:vertical}
+.fb{margin-top:10px}
+.hint{margin:8px 0 0;font-size:14px;color:var(--mute)}
+.arow{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.alist{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.alist li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;align-items:center;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.06)}
+.alist .fb{grid-column:1/-1;margin:0}
+.who b{margin-right:8px;font:700 21px var(--serif)}
+.who small{font-size:14px;color:var(--mute)}
+.lk{display:block;margin-top:4px;font-size:13px;line-height:1.45;color:var(--mute);overflow-wrap:anywhere}
+.btns{display:flex;flex-direction:column;gap:6px}
+.btns button{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:transparent;font-size:15px;white-space:nowrap}
+.btns button[data-k=m]{background:var(--seal);border-color:var(--seal);color:#fff}
+</style>
+<div class="ov" id="ov" hidden role="dialog" aria-modal="true" aria-label="저장용 카드"><img id="ovImg" alt="42년의 키워드 카드"><p>이미지를 길게 눌러 저장하거나 화면을 캡처하세요</p><div class="arow" style="justify-content:center;margin:0"><button class="ghost" id="ovSave">이미지 저장</button><button class="ghost" id="ovClose">닫기</button></div></div>
+<section id="admin" hidden>
+  <p class="top">42년 마지막 타임캡슐</p>
+  <h1>발송함</h1>
+  <p class="sub" id="aSum"></p>
+  <p class="lab"><label for="tpl">보낼 메시지</label></p>
+  <textarea id="tpl" rows="5"></textarea>
+  <p class="hint">{이름}과 {링크}는 사람마다 바뀌어 복사돼요. 이름을 누르면 그 사람 화면을 미리 볼 수 있어요.</p>
+  <div class="arow"><button class="ghost" id="copyAll">이름·링크 전체 복사</button></div>
+  <textarea class="fb" id="allFb" rows="5" readonly hidden></textarea>
+  <ul class="alist" id="alist"></ul>
+  <p class="foot">이 발송함 링크는 보내는 사람만 보관하세요.</p>
+</section>
+
+<script>
+{
+const DATA={"dd50bda8cd2714a2":["gppmbnrGlgqz5ypt","UHkfewHXmVrq615GLLaNYwT3iZNjckdvGsxBvehlEGmWJTgFtN6emf+ukwZCC4ao8oFb1tyLoe/0FG0fM5OrIazKH10K3C3qCGQTJkOxL1aZu/Qeg2MysHpJ1wGEMrWPBqmGF1BubhLfKLshclPR2GP2BXGLIWtyvwC16481IhQSuqqUfaYzId37Eh2RorKH2WaCNGr+5Dy48s4EqMXxEf4538Ici7hVxg6TlZHKoePvxqBWqTgmGtnikC83pT/y3ZIxY4ExSHPD+U6Fii85zSF425YwXJ/B5WzOqRx05A8SMuf/u1RGNHM4y+tH9gFh6FpbE2tPO2HLVigRsX1qnWVwc89pEPbr/x5YaEt4En+jV6KvARIPnJjZfKn1zTHH5c7lk3wdKwpUtdtCi/0HeZhDo6zE67xv1dkaXGnoN9+Mx+DKoAnbQPBj2t+Bvb6C0d5YLY1zE9voqw=="],"9ec7d8eca7ad235e":["ThnpAuwjaD5N3Xva","tFlwo+CTQ62dv9wgCn2I6VBCLTpOXmFZFpbWHrtzqpkm/WAW4hivS8FQryzZtk8ULiwBWM3ia2DABcDupBxs1VlzKVbc7Uu6hop+xU7PoTInrvGQETW0w0FdzthJ2nlHu++nOsm2kllFyjzHTRVPnZ4WJvsYhC2UQUxJTITYLFMsw1GMlu4SLITVnsRx6iAVX0LqIwVvFW9Q6nvcq6tX+c3ZwDaSAbsyy1mLf3vxNzH+JLJ8kIzaIYiFc1MIpH15lx+PmaVA7Lg9x54/MELSfhUJEslP9rJFk2GwkcXZOyUYLQZoxSrsGp+DzpEZ44ynjnGS+qrc6NaEUBA8HuWjHD5Vf5KVDP/rX/hg4YP+LGXAVylHrE29f/I2i2kAyBvQGGgsVFRvdhHSMa0LswIPbe80L0toGoRAR7T/+a670f6OwrSY8CGKpZl+Ntbs+LjruFpp8LW3GvVio20qLyT480g3wXXV9GufY5sV2Sa7bMRy9C3qgNXw9AIJ9PyxgQkXzNW9aD+r02hRSw6wIg6/HIENtG2Xe5s5utF9vOK7n8p5+LpDQUiFY44WUR3Pbkio5q90NkYgNh2IqwKX5QcU17XhETl0AWA="],"974bdc5324f73ba2":["damSq+qiCGA0+42q","s48EXd+PTlGmkUMtWoN9ukPfUHPHbFi650dWGEEUlWA9KsckF64zyZj989RmWqBhSP0XvT3XR3RsXYgLcPWAUXbeK/hKfJbAtXSIuQQBEwZHK8CU8b3dDrD5jbWS8oNdYsoHhYUSH+dN5LnVqJ2i7eXPR6k9yEQw3lfKhwGl7qaKBLaigLPV+L4UbPGxwG6ciPifs1qoCIQI+K9l3foIih5cAqjMAFwWAa/e7Bz77r4aXazhhc54SlQsI3ropmtCCXoukPOfL3NotMV/Kx1Noe0FvXfCsWkaNQknF05xnaUX0IH6iGcBEuIqkwpzhdKc8FeZI+4028GnZcos/2M48BzYEUABtbvV2EGMYhj4TFyVn953N4C/h1b0K7afJtfz8wG2bsgK1n7AqYeGI0G62XZXRtVyRoI9oTf662ijFF68SJXTG45s+WkrgD1NPZSrQGKpjQe3y0WFvzLisSaYoJPn3Z/WUTl8mhO/vYkJBuWM8ly/CP+c6JUo4+LPp3LLenjL+zdozpmsTDbrWXUQGrRqFFU9geNdhyX7BjN95XHc4hI="],"26dcf92d67fefe10":["/GBHIsApC3oD8YUh","1SFF8izb+/pDNV3uT0nAqZL9yz2En9937xTSndoE2iQHWYgeK2BLbbrpvpiS9U2tRlxVJbsfOxH6r6qEJjTVplBEj6YCVcLrf2nVI2hsmmszYVACjvYY76ZJZORZm9opdWgp/hqKZNrEIcdJED+vgyYY47sLt+3CSIQMlkqXcJLldPgJ/73S/mxkWJPSVbmYZA5VvOK0gKycUkpXyi8lgV8Bq95ZDYUO8vB6i6+/2b5zVvN1kuSSUOkuhb2b2GHrnMtx3z+ov/hGMT5CU7QY9OTCNkMbvTCNqIU0ukpV5m47KC6eFGtdeq/9z4T1MI47LmrEYxA/JKfICs5Is2F23fHzKzinSXuv8Jx5Nxa1JkghWlJXSDT+Dl0uUCOgvBEjASCbc8EIHPTpUgOgTevI5R5fMxCC35QjAVfypYjxxITdIoGX3ocIsZUb2NOTuM+Gfpa18gCYaxnpL+TV0TOCs31XsEvM//9sROU+xE7ankmmqEPB279wW84SB7fq5tUoowMmClcPfHcHSQw6R+J5K/9FClLXt7yWZJrDbk4="],"c738fcc0f9b41be5":["7hg/rUUrBMJwfOMB","tABoc7RJiey3AKKpgak9JP4JP6YbZKUwM93ZY5YOSp13gNqW6XKzyC8GgLMJzyBLntDvEi0Ga8bpu1De6svs79rBVGIm0H3D3RWEy1cnTG8nHg0srJcgC6SRw1+sMbYZt1pOkI5S/lrXxGOBK/UjFLXVFbC1aY03WIEnyAQD4jNxiFb7yfbLNJ7UnATJhSGQNxtAu+J/3/TzNynlaEeMHZFe2qKtRAaBMKATHlR3Nox0ditG6WJ/OHi2+cGTeVovmocMYRP5eGz5Rxc1f1iyFFxHuBwN0cxkTL3+0mKYI1oj7XA65FNHie4ypbA9OoX3yqYNV3VLAJUyQYYBMycyRpxf9T0UE8uWQSbCsdaqDKTtwXoauRRA8gB18rwABYfVv6gJ9LXqu6tV28YVHWYogA89E/nv1lRj+BoZggHgsZ+KgoQ/oj0iyUAtYInKmJ6ndeSayq4+cDDXWesGyDnSx/URv9hLp4/6LwcRYlx0APvWLxUd9E+QiSMAmo2OZZz5Th480KeQx5BwUbxFOvcR92VL3vlahSmZ8Vkc4yEZko7VGY2Nc6vYLw7g7MzOOMcGdXGBO444+MvUdqUGKdUwMGpCOSKz0gVfmoHfZhq7yzvC6Hskqp+7EYGHG6LKQt0KNkNtcMDDDD0DSx0n7KqBTQjCSWc8vhQD50vPrpUXzjkw6ml/x9CKxhgQA+dx02Dse9arKBOM9Bsmjd8B0k5S1/eb"],"abfacd25f44b44df":["9KsjXQogtjTQ9FXx","HIzQwsE0i2RLI6KRyj+bhn+lFiiuyHCX+NjLMhuE46jLx+VgHHudbLZByZwP5qjG9uL/UpUFIBrEHVf4s06kMV8Yj1TGyRUgDvQ/9EI8DhjXhI/9OOtD8IXGC5jurzy0d9mU8Y1pjinjIeOTjSzpEJAxfGDdowDl0wRsuIzZ6TD8diH3mguZjiRf8+DekdhnKjGLtAF43r/h3hHnFIkmD9n2XPQZowmxK7SXLJqOA6Xyu4KcVvDogZObKhyrLNN69pE09Ed4YlIQxOxg1mldDGaU9MSYGz3m8GTqXGuTsWlq/ki7F+ltjeyVFybeOexpLGLwtQ4B8oM1n3/Zzi/haXHePh67aiPrkyv3tERJBBA6ccJ+gJsxxEHw1G0fwH81t4MyAgaFwk4+7x+SnI7D3BYzjEb/EZ/gZN/XuW1oeW+hIFGwSFUz5tv2B/YSzLnelxsxOfmOpgMFDN/O4FRX8xZJ4sX0RgzXgNCkhiRHUOrHe/wM1eI5kbfKW3yTglU82dFXyyW8WMRxpyiMZA/Yt1Zf5+9P6+0lrHCa"],"a56a4d6d48537936":["9Yd+nIGyppo+JLGW","4yIwg9vQq92tJTlmLcLTSzkGMeWXnBwcNNU/F6O1Sa1sqrQ8KhTuTRT5hzkbCSkGsH0EUBLvc3f5Z+sMzkDfoTs1v5yH5Z0IHvh1zUFQX/V/5jSYVRpvQ/9fMc8U7jOa3lMgNEY2t5/WanCLvXyP8N6KikYzj1vbWaGvQzR2m0bzqmgMGCbq56a0Faz8xuw1qTdk4wD+0teLgqMYtotdWd1PiYG7pkb9EakzckeeYWt3h5f81Gmm063YX/IIBJvimY5pDgdptmeE8vhisGxGDWU9eCndoNDaUIA8hwE1JaJOaB2ajgo56rfTY/KnW1s2fsfVl22uBcMqQqmyHnddzmFutgXwu6fsaDoFWGPdM736NkmgeofUJa+jP3ixQXmAeNZgz4UpiGRgB8UOE+cX1shHprik12TzJJnCqbnwoorjc6uL0iPBh+hrsHY7uN2V6AJvTROIXt9V9z1KqGw0YE7w8x6UsYs2s76Rbtj4cLG+V5A7YF70eWDrSCfPWLcLMK6l0cwoeZ+wiPHk5A+ZMe1up8fifKb+P7a5j6OkWhHyzXNlvxzOHkmuogn1l4iN0WTlSWi6xvnxsh8lcZ6CBCR/0/YmW+aJJcQD+E54d/m+R1Au/anJ8XAcW0glLRZjBV1UPry8BH8JYmdFK7IorQ9BbxOMgMTGuQ/s550Wz0tUtq5ecgQrCOX7fZiPF3dqcOXZYPDu5dJxL+wdTsX6Plh4J0ZBOEKSe1SKY8+BsorRF5ExigDi4M8Fse0cG/iCnb8qz/B7EI+7BVWjxrqK6/qPpVpZhM95tnYfUefyw+/97Mai+Tc/W32wo94WZBn41gJsrceTu9hGpVHCUI2juGGOkQZYTd0N5XiK9Ig4wLxMNC17JdfJVUYsM4EZJb9Ci/nq4Hifm8xXkwvNeYfLjC5Sh/yCb/RoG7VT5JYUJB5vz9xs/wNh0E9KH7OG5i2Jc0rCPGbA4FRFCjKMGGD2Gus1k9ijFEz1L6c+XqXCd86IzQPdPnVJpvk++w31fOJaFkq/xnzYC4euS+OJoJKUN3s+FYTgTIxyepjnW7h+EQm/+Ewy4ar7pkMEbcMp7GbWNX2+e7kAfQ6Obfl12BW7GqDpmPTQzVnYtmXmPz1JKNNVuE5Qcu1CcRIB8JFJ2mCRjhHz6kHgxEWpmGSbNpZ7efU="],"05e5a25a2642a95d":["VZdJIVAdHDyMgT3Z","aZyIwSQUXCsrkPTw48o60nfa7ZWXrKhtxc6Z1h7QSSqn774A3NEfhA7uABIeEtr7QbIrE7WmgKY6LXvXTMvlUzFSB7hqwOJlk9B11IOknv3/5na5e2xbG6uy/3lMCMk8cv1I7zwWwod1LmUPQ7GLJedsQ5SbvdzV2kl0oMM64DzMg2eMRyRai2aDfDMgiMK7LJQv76oePmKLgR4usV/duy7q+UasW243MuwtlDnUdxafRvfgSWoMSnQM6C9QgxaKuf555BXfX8Rpp0Xm6LSihJRnFwvLJFGvQlmcqwROguOewWJ0DrkNkmYoLUyMjM8c5Ea924GLLozgtcv5hMKJBrQhVoTeGNGq4lvs3LNJotmc4qopk+KNSRvWRwDbp6+iqgVqGCk3Szhh+dCZRi9b9V2uu13TqyX93tcOPxbGLt1m+dpckTBjquvrgSp93cEVwLt7Ys+Lb5pP+F+vgl3pwDjfr3X5o6YyRVH3jYPwqNSs/RzHnPZn3RBtXBvCq6iSYPDfy2eddLFC3VoaAZQhbygWnZRS+tmuKUJopFDf9N2A8aljOMtrqdyaKjahi7I1fyqe+9AIrWqKa/L/gV6Bp4yFh7zMHib6psJIJMLzA/8yq/+UrRC4n+Kdp5SsoVtBvgrfxK/1o1Dn2leYfqjv4fkeKoj1mOf7q0PTq7sii1NJ4fOL4D2p6ckrWzaSpRq/BMyoJ5QrBtW5JjzgQrE+3ulmfMVrT5itf9vPm32xIfWdiqTs9v522u2gDG/qPCDnWCXc0IU9XltUYRU54h/8B0HLpsCuhCyICWTlwomq6SlDPm9Y9C85jjuq6n9GDfqhE6vc8HdIWGHSm/lPRpCPir5Q8kv2n3+BputPIsKH7wrtr1WlYxNK13M2A2oEOS+KvPGEj22iCWJcgnR3YVSlwPYAixx20mgz2o81mmca1pMCgC9260JjE0DtTtIAEzpcm0q8rrlsrEND4Nl3UbTWKmsG3zaIfLyjMQZ/jlbxb2s/MCpLN57uTyY36Muu+FnczsE1u7Swskz0NtXcn5CUoVS21AzYQWj6BPstuwm5"],"0495a85ac8172b80":["4cgl2BFwHSTcf36E","KnaZZv6EEPm7nifq18fgHctkalWAeoz59tWpn3C4IAp3qBjNsNYC3/zJCLcz3OJI9wuSXG2ezYw5reH/LOG7ktDugT4JCVi3VFYyDhcKFnzQ6S70p68ABOx7OwBH8u0fG58NhcmaBcKGAb7B0FqH+hxVN4bIti2rlrQkucaUMqBNpO1vWHgMzYC5h+Ro3bAVl9t5FcPImYnAS5YEfd8Eu4BRWqYbU8eaJPH1SG6SYzolzRfUHQoRZwviCyX9eSWPFSvMUxE5NU319fRctME/uYjYA8b3gL3pXlZNaFalOdRCtKi11q6GA0J8fYC0UI4TZH+P6dPB5djcSZmZXSyappMsUgbCmUijR29/lRSXb9Hb0IOi38M7nAZGLzSQ4iE4Dp4izCOyereSQskrb+FJ7jCBunS9bHv4Mr9tVKVMvkOTGjqslkpB11cKBJgr56hFIfBvJjy0BGdVx9LQS40wFeElxJXMPa/sx1hJQklbnIQXhc7U+/4IzW4A2V6GJIbnG5ZIeI1Gr/Bt3apF7TbyPjmCjSgFUVNUxi4CCl+cVBkOgi2pB56VTPBX4DyPUp7CjtmXMsAAKvJxa1vlNFGl9uwaciFAcY78k5ocBHZl+21EUkys4wHzfsy5nOHHXCu0sFu4ddMnnR8AAPM0Zo8aXMKM64igN3mg/YJureJtzBU+b86idSplrUvzAl5k8xMkQu5P4AKA2dXuKSrXpkv9qcE7RNjA8ZxUJGSgQQHj+um2NUlQREEpT3mrF23Q8Vj3vHgKRVnEj9jxicS2n6PzpSvI/yW+GY7+6hTQLKHPE1vR6QNItamHkVHnLYomdrxDhm3t3u2MR5PvB5A3qmmIr3ZQx9ynSlIh5G7gMAwYxUJ3JokpoYRoXRXqoQH1Wd0qLRG+ac0="],"001e8a360e3e82f7":["xVexoTRQp2jxFc2v","e+4PqLU4KS5AYaJov21d78dPPzImuRLg3Xj37o/PgnSMpTibngREng6TtrkLguerh8ZsE7ENRLzPzNcHUWSBd7JJ19DHDdRoZIHV6pcxr52JV0FN9Tuiwz+SugEkoUS19xPRw+0oySHTF058vXzM/p1QAaR/2xiu87jZbQVEYmFsm3IkN5sbAIrKxzTU6P5or1gScFKFILSqGJgoCSMsRJDu8EcV14mfARVdqpahTB8xTaLuy7+aW3J3h5zmzSCwya3Qetgqrbn3IeZFiKAOKvNZi8XNeuk4jgQ/STtDI03cPA0m0uiDTTJn1xRkOK/j5H700/tbFmzqloTjaGwITu0oLElh9+vhbzqbCdJ7DW4aBr7NSnFLHTEqe94fQoezePdSHfFtaIbLw7BI3iRFPxSjBxG5eidvTpEQikalB5+se/sfUgTYcTYnJ+GBa3HKCWwzebLP6qYDNfTjyfxB6c+iuCYekDn+yVLfaWAG4XC8ofqc4XamNqbM4sGnDeWrmPScPtbWvMv3KV4Xsvqic7ZQaL0Iwcr89Y50l+ZvVRMlK4UwpN3GbA=="],"812fa625faeda22d":["e62+KkxuI2mtrl5l","1MoEOhBzqi+f3/D7WaRareNfJOT+xk3/iCnf5vIsbWm00uY/uhnG6w2odb34x8XvP0ezcgnL2WTsURqdalakeQsPfoZPjLYr8rzUCSVmsfZ/jAhAtYWscrYTh6ACj5MX1EhPMy8LwsTRGMtQ7j3w8t8zKJw39rsRIS0rsUCOAUZALSR3xFv8tTmZRjVYUZuxotzpyEYrLT3IuZCMEQwmfXaLqSA1aEYWH9f8p3BW3lClaqRkdFQ6OWtfExqhAphwJSWv38vfMghKiIsl35+CPXyVdV8hUI+eKBYxwGphjlrVG1Yb6DQ1x7/lirQm5Tdvjb86lwcn2v7v5x0mTWAPj8vA7b4oIxbmfYkmX6U622xh6egvd8F+GBZfVFzjzfH/kVtTEjx+95bfcrIxVvSr3hbdPJwdx0s9BW7MS1LHGtmw1h2Owg=="],"434e47038e6f16b4":["IxvPq248gAsyN4GJ","HE/aMi/zxpDDUBEYwHVq2KkAEjBKiUwu6vfmkmOaQWrgxgsSu1RGDhWHrOFLNkm2N2yFJrEXX+altZwq9E2zpWW8qrq6c7dMZMLw2XDfx7qUiBa5UXCTONs0eSTBtycEjIJ9ZdBbK2uqjnyyxlNGCU9Nz0r85cgTLU6Lwrc5IvFAm+jhcpBHFFEe0C+ZrhlIg30BleFDcd+iUHVfZytXbQBsIiTyb/xReh75KaqwIYCVaL4l3mYrs1VnvDOBj8Wz+khm1v9s/uJdyYRs7cTH/j1rg0qrm4VRP92zJX8iYFjvAbkHtxa5PrFA3lGUhaBjhHsj9pSn+O5bU1fKOW6RqhJ2v917E286ruuNtF196wE8gbZOkuDDSySOGF7XTt1O8UHU3cr/nKRZICGYhRNjTSRVX6kCFXZUg9nPkU64dONDxn1f0ulNb3gxoBI6Z76g2cO2ms9G1qZNllJi8UtthLyraGKwhU3XtUThdvDa/sSSLBp+R1+OewiYOoCiVJ7IWCuhC65HGg=="],"7ded72e848ba2cdd":["D2StXd8Zwv/JXoEn","Mjx8sW6tm+JA9tPBLRWqJ0Db1ktWGtEarFvF5ZF/58jK4ahwmaARn/Y0MpgDnkdQwT8d0JkHpCqFy+3xihnE+dvZPBJ3bRXi//PdrDbpAXSrK9aMVkTLkFLfbLjmFT5n1DAGgTOp6kkSti3r3VhNJ+1fOs3sJeJyuUn3jITUD8s2KXLylorb6UyfYd8lS1UETHKX5nvsLsgO9WSNFTx3xGsfKTb/4ncvxcxa8v4J9ovEpPhgn+zL5zordMSUouy99gLAgLBdiNlmWGKU7Aqtrg59yX3a4cHCJ3i3g0B01ip7iYc6oDicSV4t7/MwwD/fVVSjHv9/qZHPmgzgOzHADZ6HU3tdMwqWGWzOZshV+EOCUSE="],"f9bbc496eb9e666b":["0mNx/moAJtieZ2RA","bDwMM44tTVJAGYzs7o8guHpfSif98/s0Vslk4Jo3CWY+nMmrSFMQBGi0fjijfdwMhtH1435Ckq9XkINgrU8bOjYj+aS5h8C34A4FR5l6KYqr7+4pQKPxo0Rk/m/3aPuZMMsyCsaPBBGjXUEmGUvfo/TlnjgXnxKf3YWmAInvOYbETNmG/lnA1qUQHrJz/1LLkRzvsrKJvQbp/+E6TRpovBsz7TL7RXkqEybyjWB/SfIyEGtFIk3hyK9K41gU1Y4O3VDr1LU914Y5c+hHA4sol5I+32tHzMwj++t8OA+eS90Dro3fuE2nq3BzneBlJvA3a1xuObiTTH5ICz2+g+W3KfSsDTpWq3LSvuvcObCiiWLrnnQe7HnOwl79CIlBlD4NQl1Jhqw7iS5v3GKyYJJbD7te0Xe1ntGryfAbTLgRcs2p4vhjH9wkdCsDX3P7yIDVWhaZ+e5ckj91yUQutDLzTXEBkrFeTU20YeDEwJHzg77S0jZoBtcoh7ugp7GVVk32Cy5pDY1NYgMjmNF3h6qLTWPR0BtT/DJum3X1QU4AIVT7r76vjDloeeEQ3NckH8dnPxQOi4s7YZ9NK86m0IS7REuUQY9Oo5fNtzhEFWjkWUdFs8P/gw53+r/Mv+zya8CLLdGtRz794O2lsiHqeX/vn1AjMyGpL3Kz5C5KCDaTDjDkIAc7Wv5cKT2RYU1F2cAvEqxa5xcVnZiqllxUmPg2o4JeDcHNHFFSL/ncIa7BeNVX1Kn/dQX0HjWxYO5KUrRCaLc3dvuHgCOYlXqQm0/uIMao0L/HNue3BTdFHvhGiLcQ6dDP44w8kQ62Y++xQgPKF3st0nZRQOiPEDRN/P5MMKYH7V2cZ9Hrf92j02pPzYlnplXyHgsR2uqGVjjiMWcRnjos0vYiPUuGPbieK/aZshpYdo1psrwPlTnIO2lQdVZDEJHJ9uLzeflNAQs+DF0kJWDeXG6x2Jsp6L9/GJRU90xqFEtKh+NbSQ=="]};
+const ADMIN=["a5c19975f8709bde","+tr2QfnCLVNQE0xY","ke496wHJtMcUzwML+KlfsmMfcDE16nl5xk2stONTEdEpLe6SFWU4qhcAaGmiMX9cnerdZ9uEA99LCPCwas4anMzZOvPhRRBj85NLiI8kCr9IhaqjZgzVB5H0htnZPwlq4CKDSMXXvZqlYHgMpCSUdXHZ0LrkI3PToEpw+seCjJQ7xyIbRqNBKY4H6sE7KTrkBqf8Kx1JtH3seQofHNtLbrBLoHVHW6gGnDLPQ4mgfTO3zKoYZ97Htc1Tfz2ucBheU0MA9IcP+30FYMu3ZuFmaJCN6buxFXFqHHeWMiC4OtwJmT+lYYaEMBeBjZoVvCGRD/tNOgn1WiBWzUaH+pqypBV3O8P0YeNhEe5ca2aTcA7og42B03RxBEhzZIRMk65XPTc2Wf5IeL5h86bYGvNBMhM0Q+zWO6kzVjDss3CC71mpw3uzDRZZZTRGJnpbaHxFX0SydecvTUzmRneLK5M87pE3Q61OEU3CmTK6qd1/HOPC/645a5Vj2r54Ok4HAn7S0t/ktOom/0hUGH4SkmQA5bFPYSyJEFvS5MuSrAvWszjUDLzMGrRg6qge7rw/z2ankB0yhDg2YZ8/NXlgeXJKRg7cezux7jQpIEZJ0W4EmkcEOHyP/8iKhW3+5U4zvI3w1HMyJ0AZHGnmKtfsONxMGyekABnPrLz1YH0ll3gxi4PN5wJtt+FQ0/DyzBqaYfd9o7oOyrsXGt/85ZTxy9ECK9GrJURIbSQB58JPuB1JCM+ByWHWg/v58pHY4oU3Wr1io5JiEF08pRfCR4MdHvoBfTDYeVYRFhHkBHUSkZtZWhPX5xD4mYIYVJEsW065BkhAg07VMPSCYUiIm2gcX6Ty9VgXwb9iZmAhcmoWBmRPxf0M7BoFloHZIEJ5XNgwrkjwyAaWFLncksbNSqMH7Uc90O3eXekQd+sMSlnCp/JZ6VJGPLvexaYESRBj42wEW73iXB8vt8ZV6QtF/SouUX99HPtAuiYDkZAEhqv2SeBft8E1LiLUiqy+9PRaIM/x"];
+const QUOTES=[["순종과 사랑과 용서를 모르면 성경을 안다고 할 수 없다","출처 : 하늘책자"],["우리는 용서를 받은 존재이기 때문에 어떠한 죄도 사해 주고 용서해 주고 품어주고 사랑해 주어야 한다","출처 : 하늘책자"],["하나님을 믿는다면 서로 사랑해야 한다. 하나님은 분쟁과 함께 하시지 않는다","출처 : 하늘책자"],["하나님의 씨를 심어 주고 하나님의 신을 심어주는 것이 죄를 용서하는 길이며 그 영혼을 참으로 사랑하는 것이다","출처 : 하늘책자"],["죄인을 죄인으로 취급하지 말고 설득시켜 의인으로 만들어야 한다","출처 : 하늘책자"],["하나님께 속한 사람은 사랑하고 용서하고 축복하는 사람이며, 마귀에게 속한 사람은 저주하고 핍박하고 거짓말을 하는 행위를 하는 자이다","출처 : 하늘책자"],["하나님은 ‘사랑’이시다. 사랑이신 하나님의 씨로 우리가 태어났다면 우리도 서로 사랑해야 한다. 시기,질투,편파,편견 이러한 것은 사단을 불러들이는 행위이다. 우리는 하나님을 알아야 한다","출처 : 하늘책자"],["하나님은 사랑이라. 하나님께로서 난 자는 사랑이 있어야 한다. 매를 때리든 벌을 주든 그 사람을 버리지 말고 고치기 위한 입장에 서야 할 것이다","출처 : 하늘책자"],["우리는 다른 사람이 잘못하면 저주하는 사람이 되지 말고, 그것을 안타깝게 여겨 그들을 깨우쳐 주는 사람이 되자","출처 : 하늘책자"],["저 길 가는 개나 벌레 하나에게도 사랑을 베푸는 사람이 되고, 원수 맺는 사람이 되면 안 된다. 그 행위의 잘못은 하나님이 갚으실 것이다","출처 : 하늘책자"],["원수들이 주리거든 먹이라, 우리는 깨우쳐 줘야 하는 입장에서 씻어주는 입장이 되어야 하는데 그들에게 흙탕물을 더 끼얹으면 안 된다","출처 : 하늘책자"],["우리를 욕한다 할지라도 욕으로 갚을 것이 아니라 사랑으로 갚고 진리로 갚아야 이것이 하나님께 낳음 받은 창조물이라 하겠다","출처 : 하늘책자"],["서로에 대해 자신의 판단으로 진정서를 올리기보다 서로 용서하고 서로 허물을 덮어주고 서로 깨우쳐 주어 올바른 길을 갈 수 있도록 해야 한다. 사랑이 있으면 허다한 죄가 사해진다(벧전4:8) 하시지 않는가?","출처 : 하늘책자"],["곁에 있는 사람끼리도 믿지 못하고 사랑 못하면서 안 보이는 하나님을 사랑하고 믿는다는 것이 이치에 맞는가? 하나님은 이치이고 진리이시다. 서로 사랑하고 마음 맞워가야 한다. 솔직하고 거짓말 하지 말고 거짓말로 남을 해아려 하지 말고, 참 말 해야 한다","출처 : 하늘책자"],["권력자의 말은 잘 들으면서 불쌍한 사람의 말은 안 듣고, 권력자에게는 맛난 것 사주면서 굶주리는 사람은 밥 한 끼 안 사주고 하면 되겠는가? 백성들의 주권이 민주주의다. 백성들의 주권을 짓밟는 권력주의가 된다면 이것은 민주주의가 아니다. 오늘날 우리도 지극히 적은 소자에게 한 것이 에수님에게 하는 것이라 말슴하신 것처럼, 말단의 어려운 사람들에게 하는 것이 하나님에게 하는 것이 된다. 그래야 사랑이 살아나고, 믿음이 살아날 것이다","출처 : 하늘책자"],["하나님이 사랑이시니 우리도 사랑이 되야 되겠고, 우리 성도들을 서로서로 사랑하자. 그래서 사랑의 나라 만들어야 되지 않겠나? 최고의 진리의 성읍으로 만들어 가도록 하자. 그리고 함께 뛰고 함께 복 받는 우리 성도들이 모두 되기를 간절히 바라며 하나님과 하늘의 천사가 우리 성도들과 항시 함께 역사하기를 두손 모아 기도 드린다","출처 : 하늘책자"],["용서가 없이 구원이 있겠나? 용서가 있어야 구원이 있는 것이다. 이러한 하늘의 사랑을 우리도 지켜서 하나님 같이 해야 된다고 보는 것이다. 그래서 우리 하나님의 나라는 하늘 문화로, 사랑으로, 그 다음에는 아주 다시는 망하지 아니하는 나라로, 최강의 하나님의 나라를 만들고 우리는 모두 다 하나님 같이 거룩하고 성군이 되자는 것이다","출처 : 하늘책자"],["이긴자의 교훈 세가지: 효, 진(참 진), 애","출처 : 하늘책자"],["우리는 하나님 중심에서 하나가 되어 하나님의 나라를 창조하고 있다. 그렇기 때문에 하나님의 이름으로, 하나님의 씨로 하나님의 생명으로 창조하는 사람은 이 세계 중에서 무엇보다도 고귀한 것이다. 너무나도 고귀한 것이다. 그렇기 때문에 마음 깊이 사랑해야 한다. 하나님 중심에서 하나가 되어야 하지 않겠나? 그래야 한다","출처 : 하늘책자"],["예수님은 하늘의 왕자이다. 그러나 그 영광 다 버리고 자신의 목숨을 바쳐 우리에게 생명을 주신 것이다","출처 : 하늘책자"],["나를 좋아하는 사람들은 가만히 놓아 두어도 나를 해치지 않는다. 그러나 나를 미워하는 사람은 어떻게든 끌어안고 가야만 해를 보지 않을 수 있다. 이것이 만고의 진리이다","출처 : 하늘책자"],["공평한 사랑이 없는 것은 잘못된 길에 선 자이다. 무엇보다도 나 자신이 하나님께 인정받는 신앙인이 되어야 하고, 스스로 낮아져 봉사하는 자가 되고, 수지 않고 기도하며, 하나님을 사랑하고 또 하나님의 사람들을 아끼고 사랑하고 보호하는 심정이 되어야 한다 ","출처 : 구역공과"],["‘원수가 주리면 먹이라, 오 리를 가자 하면 십 리까지 동행해 주라.’ 이렇게까지 그들에게 잘해주라고 성경은 말씀하신다. 원수까지도 사랑하라 하신 하나님이 그분의 자녀라면 얼마나 더 사랑하시겠는가? 하나님은 사랑이시니, 하나님께로부터 난 자는 그분에게서 난 자를 다 사랑해야 한다는 것이다","출처 : 구역공과"],["이 어려운 때에 정말 한 사람을 구원한다는 것은 쉬운 일이 아니지 않은가? 그렇게 정말 어렵게 어렵게 전도해서 ‘하늘의 별’ 즉 ‘하늘의 가족’을 만드는 것이다. 그러니 우리는 서로 사랑해야 한다. ‘(이웃을) 네 몸같이 사랑하라.’ 하신 것처럼 그리해야 한다","출처 : 구역공과"],["우리는 원수를 사랑해야 한다(마5:44). 원수를 갚으면 원수가 또 생기는 법이다. 그러지 말고, 원수까지라도 사랑해서 모두 다 하나님 안으로 들어오도록 해야 할 것이다","출처 : 구역공과"],["하나님도 예수님도 죄인을 위해 대신 십자가를 져 주셨고, 세리와 죄인과 함께 먹고 마시며 그들의 친구가 되어 주셨다(마9:9-13, 마11:19). 우리가 하나님보다 예수님보다 더 높고 거룩한가? 예수님같이 용서하고 서로 사랑하자 ","출처 : 구역공과"],["남의 죄를 용서해야 자신의 죄도 용서받는다고 하였으니, 남의 잘못만 생각하지 말고 그것이 나의 잘못도 된다고 생각하며 서로 사랑하자. 사랑은 허다한 죄를 덮는다고 하였으니(벧전4:8) 우리는 하나되어 목적을 향해 달려가도록 하자. ","출처 : 구역공과"],["일을 하다가 다른 사람이 조금 잘못(실수)이 있다 하더라도 아량으로 봐줘야 한다. 이것이 하나님의 사랑의 나라를 창설해 나가고 이루어 가는 것이다 ","출처 : 구역공과"],["무엇보다도 우리는 서로서로 사랑해야 한다. 서로 말로 도와주고 서로 사랑해야 된다는 것을 잊어서는 안 된다 ","출처 : 구역공과"],["오늘날 하나님으로부터 모든 것을 유업으로 받은 우리는 하나님께서 죄인을 사랑하신 것같이 이 모든 만물을 사랑해야 한다. 또한 새롭게 만들어서 만물을 소성(만국 소성)시켜야 한다 ","출처 : 구역공과"]];
+const BASE="https://rlfdn0813-arch.github.io/timecapsule-42/";
+const RESP=["이뤄냈어요","자라는 중이에요","다시 품을게요"];
+const TPL="42년의 마지막 날 묻어둔 타임캡슐이 열렸어요.\n{이름}님, 1년 전의 당신이 보낸 편지가 도착했어요.\n이 링크는 {이름}님만 열 수 있어요.\n{링크}";
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const te=new TextEncoder();
+const sha=async s=>new Uint8Array(await crypto.subtle.digest("SHA-256",te.encode(s)));
+const hex=b=>Array.from(b,x=>x.toString(16).padStart(2,"0")).join("");
+const unb=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function dec(tok,iv,ct){const k=await crypto.subtle.importKey("raw",await sha("tc:key:"+tok),"AES-GCM",false,["decrypt"]);return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:unb(iv)},k,unb(ct))))}
+let P=null,ID="",st={},A=null,timer=0,busy=false;
+
+function show(w){for(const s of["seal","read","admin"])$("#"+s).hidden=s!==w}
+function landing(h,s){show("seal");$("#head").textContent=h;$("#sub").textContent=s;$("#since").hidden=$("#openBtn").hidden=true;$("#toName").textContent="To.";$("#sealBtn").disabled=true}
+async function boot(){
+  clearInterval(timer);busy=false;P=null;$("#env").className="env";$("#ov").hidden=true;
+  const tok=location.hash.slice(1);
+  if(!tok)return landing("이 편지는 받는 사람의 링크로만 열려요","받은 개인 링크로 열면 봉인이 풀립니다.");
+  if(!(window.crypto&&crypto.subtle))return landing("이 브라우저에서는 봉인을 열 수 없어요","링크를 크롬이나 사파리에서 열어 주세요.");
+  try{
+    const id=hex(await sha("tc:id:"+tok)).slice(0,16);
+    if(id===ADMIN[0])return admin(await dec(tok,ADMIN[1],ADMIN[2]));
+    if(!DATA[id])throw 0;
+    P=await dec(tok,DATA[id][0],DATA[id][1]);ID=id;st=store.get("tc:"+id)||{};
+    sealed();
+  }catch(e){landing("링크를 다시 확인해 주세요","받은 링크가 끝까지 그대로 열렸는지 확인해 주세요.")}
+}
+function sealed(){
+  show("seal");scrollTo(0,0);
+  const f=P.L[0],t0=Date.parse(f.t);
+  $("#toName").textContent="To. "+P.n;
+  $("#head").textContent=P.n+"님, 1년 전의 당신이 보낸 편지가 도착했어요";
+  $("#sub").textContent=f.d+"에 봉인"+(P.L.length>1?" · 편지 "+P.L.length+"통":"");
+  $("#pm").textContent=f.t.slice(0,10).replaceAll("-",".");
+  $("#since").hidden=$("#openBtn").hidden=false;$("#sealBtn").disabled=false;
+  const tick=()=>{const s=Math.max(0,Math.floor((Date.now()-t0)/1e3)),r=s%86400;$("#days").textContent=Math.floor(s/86400).toLocaleString("ko-KR");$("#clock").textContent=[r/3600,r%3600/60,r%60].map(x=>String(Math.floor(x)).padStart(2,"0")).join(":")};
+  tick();timer=setInterval(tick,1000);
+}
+async function openSeal(){
+  if(busy||!P)return;busy=true;
+  const e=$("#env");
+  if(!reduce){e.classList.add("crack");await wait(430);e.classList.add("open");await wait(520);e.classList.add("rise");await wait(800)}
+  clearInterval(timer);reading();busy=false;
+}
+function reading(){
+  show("read");
+  const n=esc(P.n),tags=["첫 번째 편지","두 번째 편지","세 번째 편지"];
+  $("#letters").innerHTML=P.L.map((l,i)=>`<article class="paper">${P.L.length>1?`<p class="ptag">${tags[i]||""}</p>`:""}<p class="pto">To. 43년의 ${n}</p><div class="ptext">${esc(l.x)}</div><p class="pfrom"><small>${esc(l.d)}</small>From. 42년의 ${n}</p></article>`).join("");
+  $("#kwWords").innerHTML=P.k.map(w=>`<span>${esc(w)}</span>`).join("");
+  $("#kwSub").textContent=P.s||"";$("#kwSub").hidden=!P.s;
+  chips();deck();scrollTo(0,0);
+  if(!reduce)$("#read").animate([{opacity:0,transform:"translateY(24px)"},{opacity:1,transform:"none"}],{duration:700,easing:"cubic-bezier(.2,.8,.2,1)"});
+}
+function chips(){for(const b of document.querySelectorAll("#chips button"))b.setAttribute("aria-pressed",String(+b.dataset.r===st.r))}
+function deck(){
+  const has=Number.isInteger(st.q)&&!!QUOTES[st.q];
+  $("#fan").hidden=has;$("#qcard").hidden=!has;
+  $("#drawHint").textContent=has?"이번에 뽑은 말씀이에요":"마음 가는 카드를 한 장 고르세요";
+  if(has){$("#qtext").textContent=QUOTES[st.q][0].trim();$("#qsrc").textContent=QUOTES[st.q][1]}
+  else{$("#fan").className="fan";$("#fan").innerHTML=Array.from({length:7},(_,i)=>`<button class="card" style="--a:${(i-3)*9}deg" aria-label="${i+1}번째 카드 뽑기"></button>`).join("")}
+}
+function lines(x,t,w){const out=[];for(const para of String(t).split("\n")){let cur="";for(const word of para.split(" ")){const tr=cur?cur+" "+word:word;if(x.measureText(tr).width<=w){cur=tr;continue}if(cur)out.push(cur);cur="";if(x.measureText(word).width<=w){cur=word;continue}for(const ch of word){if(x.measureText(cur+ch).width>w){out.push(cur);cur=ch}else cur+=ch}}out.push(cur)}return out}
+function round(x,a,b,w,h,r){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath()}
+function card(q){
+  const W=1080,H=1920,c=document.createElement("canvas");c.width=W;c.height=H;const x=c.getContext("2d");
+  const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,"#0b1330");g.addColorStop(1,"#1b2a5c");x.fillStyle=g;x.fillRect(0,0,W,H);
+  let s=parseInt(ID.slice(0,8),16)||7;const rnd=()=>(s=(Math.imul(s,1664525)+1013904223)>>>0)/4294967296;
+  x.fillStyle="#fff";for(let i=0;i<150;i++){x.globalAlpha=.2+rnd()*.6;x.beginPath();x.arc(rnd()*W,rnd()*H,.8+rnd()*2.2,0,7);x.fill()}x.globalAlpha=1;
+  const m=document.createElement("canvas");m.width=m.height=220;const mx=m.getContext("2d");mx.fillStyle="#f3efe2";mx.beginPath();mx.arc(110,110,70,0,7);mx.fill();mx.globalCompositeOperation="destination-out";mx.beginPath();mx.arc(140,88,64,0,7);mx.fill();x.drawImage(m,W-310,60);
+  const L=96,MW=W-2*L,serif='"Gowun Batang",serif',sans='"Gowun Dodum",sans-serif';
+  const txt=(t,f,col,y,X=L)=>{x.font=f;x.fillStyle=col;x.fillText(t,X,y)};
+  let y=190;
+  txt("42년 마지막 타임캡슐","400 38px "+sans,"#a6b0d6",y);
+  y+=118;txt(P.n,"700 80px "+serif,"#eef0fa",y);
+  y+=150;txt("42년의 키워드","400 38px "+sans,"#a6b0d6",y);
+  const base=P.k.length>2?100:P.k.length>1?128:156;
+  for(const w of P.k){let fs=base;x.font="700 "+fs+"px "+serif;while(x.measureText(w).width>MW&&fs>50){fs-=4;x.font="700 "+fs+"px "+serif}y+=fs*1.14;txt(w,x.font,"#fbf8f1",y)}
+  if(P.s){x.font="400 40px "+sans;for(const l of lines(x,P.s,MW)){y+=56;txt(l,x.font,"#a6b0d6",y)}}
+  if(Number.isInteger(st.r)){const t="43년의 대답 · "+RESP[st.r];x.font="700 40px "+sans;const w=x.measureText(t).width+64;y+=64;x.fillStyle="#b8263f";round(x,L,y,w,76,38);x.fill();txt(t,x.font,"#fff",y+51,L+32);y+=76}
+  const bottom=H-215;
+  if(q){
+    const qt=q[0].trim(),pad=60,room=bottom-(y+70);let fs=56,ls=[],bh=0;
+    for(fs of[56,52,48,44,40,36,33,30,28,26,24]){x.font="400 "+fs+"px "+serif;ls=lines(x,qt,MW-2*pad);bh=pad+ls.length*fs*1.75+40+34+pad;if(bh<=room)break}
+    const max=Math.max(1,Math.floor((room-(pad*2+74))/(fs*1.75)));
+    if(ls.length>max){ls=ls.slice(0,max);ls[max-1]=ls[max-1].replace(/.$/,"…");bh=pad+max*fs*1.75+40+34+pad}
+    const top=y+70+Math.max(0,(room-bh)/2);x.fillStyle="#fbf8f1";round(x,L,top,MW,bh,28);x.fill();
+    x.font="400 "+fs+"px "+serif;x.fillStyle="#2c2a33";ls.forEach((l,i)=>x.fillText(l,L+pad,top+pad+fs+i*fs*1.75));
+    x.font="400 30px "+sans;x.fillStyle="#6f6a73";x.textAlign="right";x.fillText(q[1],L+MW-pad,top+bh-pad+4);x.textAlign="left";
+  }
+  const k=new Date(Date.now()+324e5),today=k.getUTCFullYear()+"."+String(k.getUTCMonth()+1).padStart(2,"0")+"."+String(k.getUTCDate()).padStart(2,"0");
+  txt(P.L[0].t.slice(0,10).replaceAll("-",".")+" 봉인  ·  "+today+" 개봉","400 34px "+sans,"#a6b0d6",H-112);
+  const sx=W-L-60,sy=H-124,sg=x.createRadialGradient(sx-20,sy-22,6,sx,sy,66);sg.addColorStop(0,"#e45a70");sg.addColorStop(.6,"#b3233c");sg.addColorStop(1,"#6c0e21");
+  x.fillStyle=sg;x.beginPath();x.arc(sx,sy,60,0,7);x.fill();x.strokeStyle="rgba(108,14,33,.55)";x.lineWidth=4;x.beginPath();x.arc(sx,sy,40,0,7);x.stroke();
+  x.font="700 38px "+serif;x.textAlign="center";x.fillStyle="#7a1226";x.fillText("42",sx,sy+14);x.textAlign="left";
+  return c.toDataURL("image/jpeg",.92);
+}
+const link=p=>(BASE||"")+"#"+p.t;
+const msg=p=>$("#tpl").value.replaceAll("{이름}",p.n).replaceAll("{링크}",link(p));
+function admin(a){
+  A=a;show("admin");scrollTo(0,0);
+  $("#aSum").textContent=a.p.length+"명 · 편지 "+a.p.reduce((s,p)=>s+p.c,0)+"통 · 각 링크는 그 사람의 편지만 열어요";
+  $("#tpl").value=store.get("tc:tpl")||TPL;
+  $("#alist").innerHTML=a.p.map((p,i)=>`<li><div class="who"><b>${esc(p.n)}</b>${p.c>1?`<small>편지 ${p.c}통</small>`:""}<a class="lk" href="#${esc(p.t)}">${esc(link(p))}</a></div><div class="btns"><button data-i="${i}" data-k="m">메시지 복사</button><button data-i="${i}" data-k="l">링크만 복사</button></div><textarea class="fb" rows="4" readonly hidden></textarea></li>`).join("");
+}
+async function copy(t,b,fb){b.dataset.l=b.dataset.l||b.textContent;try{await navigator.clipboard.writeText(t);fb.hidden=true;b.textContent="복사됨";setTimeout(()=>b.textContent=b.dataset.l,1600)}catch(e){fb.value=t;fb.hidden=false;fb.focus();fb.select()}}
+
+$("#sealBtn").addEventListener("click",openSeal);
+$("#openBtn").addEventListener("click",openSeal);
+$("#chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const r=+b.dataset.r;if(st.r===r)delete st.r;else st.r=r;store.set("tc:"+ID,st);chips()});
+$("#fan").addEventListener("click",async e=>{
+  const b=e.target.closest(".card"),f=$("#fan");if(!b||f.classList.contains("done"))return;
+  f.classList.add("done");b.classList.add("pick");
+  st.q=crypto.getRandomValues(new Uint32Array(1))[0]%QUOTES.length;store.set("tc:"+ID,st);
+  if(!reduce)await wait(700);
+  deck();
+  if(!reduce)$("#qcard").animate([{transform:"perspective(900px) rotateY(85deg)",opacity:0},{transform:"none",opacity:1}],{duration:650,easing:"cubic-bezier(.2,.8,.2,1)"});
+});
+$("#saveBtn").addEventListener("click",async e=>{
+  const b=e.currentTarget;if(b.disabled||!P)return;b.disabled=true;const label=b.textContent;b.textContent="카드 만드는 중…";
+  try{
+    const q=Number.isInteger(st.q)?QUOTES[st.q]:null;
+    const sample=P.n+P.k.join("")+(P.s||"")+"42년의 키워드 마지막 타임캡슐 43년의 대답 봉인 개봉 0123456789.·…"+RESP.join("")+(q?q[0]+q[1]:"");
+    await Promise.race([Promise.all(['700 80px "Gowun Batang"','400 40px "Gowun Batang"','400 36px "Gowun Dodum"'].map(f=>document.fonts.load(f,sample))),wait(5000)]);
+    $("#ovImg").src=card(q);$("#ov").hidden=false;$("#ovClose").focus();
+    $("#saveMsg").textContent="키워드와 뽑은 말씀을 한 장의 이미지로 만들어요.";
+  }catch(err){$("#saveMsg").textContent="이미지를 만들지 못했어요. 화면을 캡처해 간직해 주세요."}
+  b.disabled=false;b.textContent=label;
+});
+$("#ovClose").addEventListener("click",()=>{$("#ov").hidden=true;$("#saveBtn").focus()});
+$("#ovSave").addEventListener("click",async()=>{
+  const src=$("#ovImg").src,name="타임캡슐-"+(P?P.n:"카드")+".jpg";
+  try{const blob=await (await fetch(src)).blob(),file=new File([blob],name,{type:"image/jpeg"});
+    if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file]});return}}catch(e){if(e&&e.name==="AbortError")return}
+  try{const a=document.createElement("a");a.href=src;a.download=name;document.body.appendChild(a);a.click();a.remove()}catch(e){}
+});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#ov").hidden){$("#ov").hidden=true}});
+$("#tpl").addEventListener("input",()=>store.set("tc:tpl",$("#tpl").value));
+$("#alist").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const p=A.p[+b.dataset.i];copy(b.dataset.k==="m"?msg(p):link(p),b,b.closest("li").querySelector(".fb"))});
+$("#copyAll").addEventListener("click",e=>copy(A.p.map(p=>p.n+"  "+link(p)).join("\n"),e.currentTarget,$("#allFb")));
+addEventListener("hashchange",boot);
+boot();
+}
+</script>
+</body>
+</html>
